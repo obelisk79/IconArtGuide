@@ -10,8 +10,8 @@ The following links describe the underlying theory behind these guidelines:
 - [Cognitive Load](https://lawsofux.com/cognitive-load/) -- Minimize complexity to reduce cognitive load.
 - [Jakob’s Law](https://lawsofux.com/jakobs-law/) -- Follow existing conventions for familiar user experience.
 - [Law of Prägnanz](https://lawsofux.com/law-of-pr%C3%A4gnanz/) -- Strive for simple and memorable forms.
-- [Law of Similarity](https://lawsofux.com/law-of-similarity/) -- Elements that look alike are seen as related. The same color and shape must mean the same function everywhere.
-- [Law of Proximity](https://lawsofux.com/law-of-proximity/) -- Elements placed close together are seen as a group. Overlays belong to the symbol they sit beside.
+- [Law of Similarity](https://lawsofux.com/law-of-similarity/) -- The same color and shape must have consistent meaning.
+- [Law of Proximity](https://lawsofux.com/law-of-proximity/) -- Elements (overlay+icon) placed close together are seen as a group.
 - [Von Restorff Effect](https://lawsofux.com/von-restorff-effect/) -- The item that differs is the one remembered. Use accent color sparingly so it stands out.
 - [Mental Model](https://lawsofux.com/mental-model/) -- Match how users already think about an operation, not how the software performs it.
 - [Paradox of the Active User](https://lawsofux.com/paradox-of-the-active-user/) -- Users rarely read documentation or wait for tooltips. An icon must explain itself.
