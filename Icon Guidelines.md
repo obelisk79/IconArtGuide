@@ -6,13 +6,16 @@ If a picture is worth a thousand words, a well-designed icon is worth at least a
 
 The following links describe the underlying theory behind these guidelines:
 
-- [Aesthetic-Usability Effect](https://lawsofux.com/aesthetic-usability-effect) -- Icons should be visually appealing to improve usability.
+- [Aesthetic-Usability Effect](https://lawsofux.com/aesthetic-usability-effect/) -- Icons should be visually appealing to improve usability.
 - [Cognitive Load](https://lawsofux.com/cognitive-load/) -- Minimize complexity to reduce cognitive load.
 - [Jakob’s Law](https://lawsofux.com/jakobs-law/) -- Follow existing conventions for familiar user experience.
 - [Law of Prägnanz](https://lawsofux.com/law-of-pr%C3%A4gnanz/) -- Strive for simple and memorable forms.
-- [Law of Uniform Connectedness](https://lawsofux.com/law-of-uniform-connectedness/) -- Group related elements visually.
-- [Paradox of the Active User](https://lawsofux.com/paradox-of-the-active-user/) -- Balance simplicity with understandable forms.
-- [Tesler’s Law](https://lawsofux.com/teslers-law/) -- Avoid offloading complexity onto the user wherever possible.
+- [Law of Similarity](https://lawsofux.com/law-of-similarity/) -- Elements that look alike are seen as related. The same color and shape must mean the same function everywhere.
+- [Law of Proximity](https://lawsofux.com/law-of-proximity/) -- Elements placed close together are seen as a group. Overlays belong to the symbol they sit beside.
+- [Von Restorff Effect](https://lawsofux.com/von-restorff-effect/) -- The item that differs is the one remembered. Use accent color sparingly so it stands out.
+- [Mental Model](https://lawsofux.com/mental-model/) -- Match how users already think about an operation, not how the software performs it.
+- [Paradox of the Active User](https://lawsofux.com/paradox-of-the-active-user/) -- Users rarely read documentation or wait for tooltips. An icon must explain itself.
+- [Recognition Rather Than Recall](https://www.nngroup.com/articles/recognition-and-recall/) -- Icons let users recognize a command instead of remembering its name. Clarity is the whole point.
 
 ### Terminology
 
