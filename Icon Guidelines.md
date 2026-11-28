@@ -12,10 +12,10 @@ The following links describe the underlying theory behind these guidelines:
 - [Law of Prägnanz](https://lawsofux.com/law-of-pr%C3%A4gnanz/) -- Strive for simple and memorable forms.
 - [Law of Similarity](https://lawsofux.com/law-of-similarity/) -- The same color and shape must have consistent meaning.
 - [Law of Proximity](https://lawsofux.com/law-of-proximity/) -- Elements (overlay+icon) placed close together are seen as a group.
-- [Von Restorff Effect](https://lawsofux.com/von-restorff-effect/) -- The item that differs is the one remembered. Use accent color sparingly so it stands out.
-- [Mental Model](https://lawsofux.com/mental-model/) -- Match how users already think about an operation, not how the software performs it.
-- [Paradox of the Active User](https://lawsofux.com/paradox-of-the-active-user/) -- Users rarely read documentation or wait for tooltips. An icon must explain itself.
-- [Recognition Rather Than Recall](https://www.nngroup.com/articles/recognition-and-recall/) -- Icons let users recognize a command instead of remembering its name. Clarity is the whole point.
+- [Von Restorff Effect](https://lawsofux.com/von-restorff-effect/) -- Items that differ are memorable. Use accents color sparingly.
+- [Mental Model](https://lawsofux.com/mental-model/) -- Match how users think about an operation, not how the software performs it.
+- [Paradox of the Active User](https://lawsofux.com/paradox-of-the-active-user/) -- Users rarely read docs or tooltips. An icon must explain itself.
+- [Recognition Rather Than Recall](https://www.nngroup.com/articles/recognition-and-recall/) -- Clear icons have recognition instead of remembering names.
 
 ### Terminology
 
